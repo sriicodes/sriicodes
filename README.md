@@ -37,7 +37,7 @@ UPI Dispute Triage & Proactive Detection Engine
 
 ### SnapLink
 - URL shortener built with FastAPI, Redis and PostgreSQL, with a React-based frontend.
-- [Live Demo](https://snaplink-frontend-eight.vercel.app/) | | [Repository](https://github.com/sriicodes/SnapLink)
+- [Live Demo](https://snaplink-frontend-eight.vercel.app/) | [Repository](https://github.com/sriicodes/SnapLink)
 
 ### Business Automation System
 - FastAPI-based automation project with automated testing using Pytest and Playwright.
