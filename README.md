@@ -36,7 +36,9 @@ UPI Dispute Triage & Proactive Detection Engine
 - [Live Demo](https://frontend-one-sigma-72.vercel.app/) | [Repository](https://github.com/sriicodes/dispute-engine)
 
 ### SnapLink
-URL shortener built with FastAPI, Redis and PostgreSQL, with a React-based frontend.
+- URL shortener built with FastAPI, Redis and PostgreSQL, with a React-based frontend.
+- [Live Demo](https://snaplink-frontend-eight.vercel.app/)
+
 
 ### CertiScan
 Deepfake document detection system with a React and TypeScript frontend.
