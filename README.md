@@ -69,14 +69,6 @@
   <img src="https://streak-stats.demolab.com?user=sriicodes&theme=transparent&hide_border=true" />
 </p>
 
-### 🐍 Contribution Graph
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/sriicodes/sriicodes/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
-</p>
-
----
-
 <p align="center">
   <i>Building, learning, and getting better every day.</i> ✨
 </p>
