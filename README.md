@@ -5,8 +5,7 @@
 <p align="center">
   <a href="https://portfolio-xi-virid-49.vercel.app/">Portfolio</a> •
   <a href="https://www.linkedin.com/in/srishtisinha3006/">LinkedIn</a> •
-  <a href="https://github.com/sriicodes">GitHub</a> •
-  <a href="mailto:srishtiatwork25@gmail.com">Email</a>
+  <a href="https://github.com/sriicodes">GitHub</a>
 </p>
 
 ---
